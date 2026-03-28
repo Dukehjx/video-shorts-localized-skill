@@ -1,0 +1,7 @@
+interface:
+  display_name: "Video Shorts Localized"
+  short_description: "Create short clips in one or more subtitle languages."
+  default_prompt: "Use $video-shorts-localized to turn this video into several short clips with subtitles in the languages I specify."
+
+policy:
+  allow_implicit_invocation: true
